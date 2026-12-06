@@ -1,0 +1,8 @@
+VEBAUTI Consulting — sitio web
+
+1. Llena tus datos en: datos/contenido.js (todo lo que está entre corchetes [ ]).
+2. Sigue la guía "Guía paso a paso: publicar el sitio de VEBAUTI Consulting"
+   para publicarlo en Azure, conectar tu dominio, crear tu correo y verificar
+   el dominio en Meta.
+
+Este archivo LEEME.txt no forma parte del sitio; puedes subirlo o borrarlo.
