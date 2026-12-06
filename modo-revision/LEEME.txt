@@ -1,0 +1,11 @@
+MODO REVISIÓN (sitio privado en Azure)
+
+El archivo config-modo-revision.txt de esta carpeta hace que el sitio solo lo
+puedan ver las personas que invites desde Azure (rol "revisor").
+
+Para activarlo: copia el contenido de config-modo-revision.txt y pégalo en lugar del
+contenido del staticwebapp.config.json que está en la raíz del repositorio.
+Para volver a hacerlo público: pega de nuevo el contenido original
+(está en el .zip, en la raíz).
+
+Antes de enviar tu app a revisión de Meta, el sitio debe ser público.
