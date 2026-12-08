@@ -1,13 +1,13 @@
 {
   "trailingSlash": "always",
   "routes": [
-    { "route": "/en-construccion/*" },
+    { "route": "/modo-construccion/*" },
     { "route": "/privacidad/*" },
     { "route": "/terminos/*" },
     { "route": "/eliminacion-de-datos/*" },
     { "route": "/assets/*" },
     { "route": "/datos/*" },
-    { "route": "/*", "rewrite": "/en-construccion/index.html", "headers": { "X-Robots-Tag": "noindex" } }
+    { "route": "/*", "rewrite": "/modo-construccion/en-construccion/index.html", "headers": { "X-Robots-Tag": "noindex" } }
   ],
   "globalHeaders": {
     "X-Content-Type-Options": "nosniff",
