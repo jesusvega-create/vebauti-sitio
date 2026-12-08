@@ -1,0 +1,18 @@
+{
+  "trailingSlash": "always",
+  "routes": [
+    { "route": "/en-construccion/*" },
+    { "route": "/privacidad/*" },
+    { "route": "/terminos/*" },
+    { "route": "/eliminacion-de-datos/*" },
+    { "route": "/assets/*" },
+    { "route": "/datos/*" },
+    { "route": "/*", "rewrite": "/en-construccion/index.html", "headers": { "X-Robots-Tag": "noindex" } }
+  ],
+  "globalHeaders": {
+    "X-Content-Type-Options": "nosniff",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "X-Frame-Options": "SAMEORIGIN"
+  },
+  "mimeTypes": { ".json": "application/json" }
+}
