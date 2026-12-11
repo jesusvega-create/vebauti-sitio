@@ -1,14 +1,8 @@
 {
   "trailingSlash": "always",
-  "routes": [
-    { "route": "/modo-construccion/*" },
-    { "route": "/privacidad/*" },
-    { "route": "/terminos/*" },
-    { "route": "/eliminacion-de-datos/*" },
-    { "route": "/assets/*" },
-    { "route": "/datos/*" },
-    { "route": "/*", "rewrite": "/modo-construccion/en-construccion/index.html", "headers": { "X-Robots-Tag": "noindex" } }
-  ],
+  "responseOverrides": {
+    "404": { "rewrite": "/404.html", "statusCode": 404 }
+  },
   "globalHeaders": {
     "X-Content-Type-Options": "nosniff",
     "Referrer-Policy": "strict-origin-when-cross-origin",
