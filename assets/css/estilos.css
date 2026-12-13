@@ -38,6 +38,7 @@ p { margin: 0 0 1em; }
 .encabezado .contenedor { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 68px; }
 .logo { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--marino); }
 .logo svg { width: 36px; height: 36px; flex: none; }
+
 .logo span { font-family: var(--serif); font-size: 1.25rem; font-weight: 700; letter-spacing: .02em; }
 .logo small { display: block; font-family: var(--sans); font-size: .7rem; letter-spacing: .14em; color: var(--agua-oscuro); font-weight: 600; text-transform: uppercase; }
 .menu { display: flex; align-items: center; gap: 4px; list-style: none; margin: 0; padding: 0; }
@@ -176,3 +177,7 @@ p { margin: 0 0 1em; }
 .legal-texto h3 { font-size: 1.1rem; margin-top: 1.4em; }
 .legal-texto li { margin-bottom: 6px; }
 .actualizado { color: var(--texto-2); font-size: .9rem; }
+
+/* Logotipo oficial de VEBAUTI (reemplaza el ícono anterior) */
+.logo svg { display: none; }
+.logo::before { content: ""; flex: none; width: 50px; height: 47px; background: url("../img/logo-emblema.png") center / contain no-repeat; }
